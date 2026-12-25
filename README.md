@@ -1,5 +1,8 @@
 # Gentoo `dwl` Dotfiles
 
+![Desktop Preview](ss.png)
+
+
 Personal **dwl** (Wayland compositor inspired by *dwm*) configuration featuring a minimalist monochrome color scheme on Gentoo Linux.
 
 ## Directory Structure
@@ -25,7 +28,6 @@ Based on `dwl/config.h`, make sure the following packages are installed on your 
 * **Terminal:** `gui-apps/foot`
 * **App Launcher:** `gui-apps/wmenu`
 * **Wallpaper:** `gui-apps/swaybg`
-* **Screenshot & Clipboard:** `gui-apps/grim`, `gui-apps/slurp`, `gui-apps/wl-clipboard`
 * **Audio & Brightness:** `media-video/wireplumber` (`wpctl`), `media-video/pipewire`, `app-misc/brightnessctl`
 * **File Manager & Browser:** `xfce-base/thunar`, `www-client/firefox-bin`
 
@@ -38,8 +40,8 @@ sudo emerge -av gui-apps/foot gui-apps/wmenu gui-apps/swaybg gui-apps/grim gui-a
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com ~/dotfiles
-   cd ~/dotfiles
+   git clone https://github.com
+   cd gentoodwl
    ```
 
 2. **Place the source and config files into their target paths:**
